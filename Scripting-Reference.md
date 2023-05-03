@@ -1,6 +1,16 @@
 # How to interact
 You should use the UpgradeSystem and put it on a gameobject in your scene.
 
+## Unity Events
+There are unity events for every modification that happens.
+* Buff Added.
+* Buff Removed
+* Debuff Added.
+* Debuff Removed.
+* Upgrade Added.
+* Upgrade Removed.
+* Upgrades Changed.
+
 ## Exceptions
 
 ### StatisticNotFoundException
